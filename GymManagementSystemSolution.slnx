@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="D:/Route Solutions/MVC/Session02/GymManagementSystemSolution/GymManagementBLL/GymManagementBLL.csproj" Id="b0ffbb52-d11f-431b-b22b-5d61fac92168" />
+  <Project Path="D:/Route Solutions/MVC/Session02/GymManagementSystemSolution/GymManagementDAL/GymManagementDAL.csproj" Id="da53ce5a-159e-478a-b2bc-55e69293828e" />
+  <Project Path="D:/Route Solutions/MVC/Session02/GymManagementSystemSolution/GymManagementPL/GymManagementPL.csproj" />
+</Solution>

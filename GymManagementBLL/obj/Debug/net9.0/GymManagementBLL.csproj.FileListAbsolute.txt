@@ -1,0 +1,15 @@
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.deps.json
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.pdb
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.pdb
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.AssemblyReference.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfoInputs.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfo.cs
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.CoreCompileInputs.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManag.CEDF2700.Up2Date
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\refint\GymManagementBLL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.pdb
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementBLL\obj\Debug\net9.0\ref\GymManagementBLL.dll

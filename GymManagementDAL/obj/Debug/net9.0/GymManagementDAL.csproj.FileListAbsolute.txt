@@ -1,0 +1,12 @@
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+D:\Route Solutions\MVC\Session02\GymManagementSystemSolution\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
